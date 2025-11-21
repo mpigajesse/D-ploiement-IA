@@ -1,0 +1,21 @@
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+jupyter
+notebook
+ipython
+ipywidgets
+torch
+torchvision
+tqdm
+Pillow
+scikit-image
+scipy
+joblib
+cloudpickle
+
+# Notes:
+# - On Google Colab, `torch` and `torchvision` are usually preinstalled.
+# - For CUDA-enabled installs, follow official PyTorch instructions: https://pytorch.org/get-started/locally/
